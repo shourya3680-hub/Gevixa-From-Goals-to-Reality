@@ -1,0 +1,6 @@
+{
+  "name": "Gevixa-From Goals to Reality",
+  "description": "AI Task Execution Platform that converts goals into interactive structured plans with actionable tasks and visual timelines",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
